@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+nav{
+    background:#333;
+    padding:15px;
+    display:flex;
+    justify-content:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+section{
+    padding:30px;
+    text-align:center;
+}
+
+.services{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.card{
+    border:1px solid gray;
+    padding:20px;
+    width:200px;
+}
+
+@media(max-width:600px){
+    .services{
+        flex-direction:column;
+        align-items:center;
+    }
+}
